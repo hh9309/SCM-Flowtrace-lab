@@ -1,0 +1,6 @@
+{
+  "name": "FlowTrace SCM 供应链流程建模与瓶颈诊断平台",
+  "description": "集流程代数门禁、跨部门泳道拓扑、全链路单据穿透、VA/NVA瓶颈剖析、离散事件仿真与AI流程重构于一体的供应链流程治理平台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
